@@ -1,0 +1,70 @@
+{
+  "site": {
+    "title": "Baghèt Band",
+    "subtitle": "Bergamo Folk Group",
+    "description": "The Baghèt Band is a folk group from Bergamo dedicated to rediscovering and promoting the popular musical tradition through the Bergamo bagpipe"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "baghet": "The Baghèt",
+    "repertoire": "Repertoire",
+    "gallery": "Gallery",
+    "video": "Video",
+    "contacts": "Contacts"
+  },
+  "hero": {
+    "title": "Baghèt Band",
+    "subtitle": "Bergamo Folk Group",
+    "quote": "A real tradition is not testimony to a distant past, it is a living force that animates and nourishes the present",
+    "quoteAuthor": "Igor Stravinsky, Poetics of Music"
+  },
+  "about": {
+    "title": "About Us",
+    "intro": "The Baghèt Band was founded in 2008 by a group of friends who love music and popular traditions related to a particular instrument that has been present in our province for many centuries, the Bergamo Bagpipe called \"Baghèt\".",
+    "mission": "The main purpose is to bring this instrument to the attention of an increasingly wide and young audience, highlighting those characteristics typical of bagpipes, with melodies that are not only identified with the Christmas tradition.",
+    "description": "The bagpipe band with the sound of the 'Baghèt' and percussion aims to revive and spread the historical, folk and cultural traditions of our land, starting from the medieval period up to the present day.",
+    "affiliation": "The Baghèt Band is affiliated with the Italian Federation of Popular Traditions"
+  },
+  "baghet": {
+    "title": "The Baghèt",
+    "description": "The group is directed by Maestro Maurizio Pandolfi from Ghisalba, who graduated in clarinet from the Antonio Buzzolla Conservatory of Music in Adria.",
+    "journey": "After self-studying the Molise bagpipe and the ciaramella, he was attracted to the Bergamo bagpipe. Not finding technical musical references for this instrument, he studied the performance techniques of other European bagpipes in order to apply them to the Bergamo bagpipe.",
+    "method": "In collaboration with cel-isa music editions, he prepared a method for studying the Bergamo bagpipe.",
+    "artwork": "The baghèt at the center of the banner, made with \"sanguigna\" technique, is the work of Maestro Mario Giulivi, born in Martinengo (BG)."
+  },
+  "repertoire": {
+    "title": "Musical Repertoire",
+    "intro": "The genres performed are:",
+    "medieval": {
+      "title": "Medieval / Renaissance Music",
+      "items": "Conductus, Sequences, Estampies, Motets, Dances, Salterelli, Tourdion"
+    },
+    "sacred": {
+      "title": "Sacred Music",
+      "items": "Laude, Hymns, Chants"
+    },
+    "popular": {
+      "title": "Bergamo Popular Tradition",
+      "items": "Dances and songs from the Bergamo popular tradition from the late 1800s to today, also with original lyrics"
+    },
+    "versatility": "The versatility of the Baghèt Band members and the varied musical repertoire allow us to be present in various formations within folk and religious events and historical reenactments."
+  },
+  "gallery": {
+    "title": "Gallery"
+  },
+  "video": {
+    "title": "Video",
+    "description": "Discover our music on YouTube channel"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "email": "Email",
+    "social": "Social",
+    "youtube": "YouTube Channel"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "builtWith": "Built with"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "site": {
+    "title": "Baghèt Band",
+    "subtitle": "Gruppo Folkloristico Bergamasco",
+    "description": "La Baghèt Band è un gruppo folkloristico bergamasco dedicato alla riscoperta e valorizzazione della tradizione musicale popolare attraverso la cornamusa bergamasca"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Chi Siamo",
+    "baghet": "Il Baghèt",
+    "repertoire": "Repertorio",
+    "gallery": "Gallery",
+    "video": "Video",
+    "contacts": "Contatti"
+  },
+  "hero": {
+    "title": "Baghèt Band",
+    "subtitle": "Gruppo Folkloristico Bergamasco",
+    "quote": "Una vera tradizione non è testimonianza di un passato remoto, è una forza viva che anima e alimenta il presente",
+    "quoteAuthor": "Igor Stravinskij, Poetica della musica"
+  },
+  "about": {
+    "title": "Chi Siamo",
+    "intro": "La Baghèt Band nasce nel 2008 per iniziativa di un gruppo di amici amanti della musica, delle tradizioni popolari legate ad un particolare strumento presente nella nostra provincia già da molti secoli, la Cornamusa Bergamasca denominata \"Baghèt\".",
+    "mission": "Lo scopo principale è quello di riportare all'attenzione di un pubblico sempre più vasto e giovane questo strumento esaltandone quelle caratteristiche tipiche degli aerofoni a sacco, con melodie che non si identificano solo nella tradizione natalizia.",
+    "description": "La banda di cornamuse con il suono del 'Baghèt' e di percussioni si prefigge lo scopo di riportare in vita e diffondere le tradizioni storiche, folkloristiche e culturali della nostra terra, partendo dal periodo medioevale, fino ai nostri giorni.",
+    "affiliation": "La Baghèt Band è affiliata alla Federazione Italiana Tradizioni Popolari"
+  },
+  "baghet": {
+    "title": "Il Baghèt",
+    "description": "La direzione del gruppo è affidata al M° Maurizio Pandolfi di Ghisalba, diplomato in clarinetto presso il conservatorio di musica Antonio Buzzolla di Adria.",
+    "journey": "Dopo aver intrapreso da autodidatta gli studi della zampogna molisana e della ciaramella, viene attratto dalla cornamusa bergamasca, non trovando riferimenti tecnico musicali, per questo strumento, studia le tecniche esecutive di altre cornamuse europee per poterle applicare alla cornamusa bergamasca.",
+    "method": "In collaborazione con le edizioni musicali cel-isa ha preparato il metodo per lo studio della cornamusa bergamasca.",
+    "artwork": "Il baghèt al centro dello stendardo realizzato con la \"sanguigna\" è opera del Maestro Mario Giulivi nato a Martinengo (BG)."
+  },
+  "repertoire": {
+    "title": "Repertorio Musicale",
+    "intro": "I generi trattati sono:",
+    "medieval": {
+      "title": "Musica Medioevale / Rinascimentale",
+      "items": "Conductus, Sequenze, Estampie, Mottetti, Danze, Salterelli, Tourdion"
+    },
+    "sacred": {
+      "title": "Musica Sacra",
+      "items": "Laude, Inni, Canti"
+    },
+    "popular": {
+      "title": "Tradizione Popolare Bergamasca",
+      "items": "Danze e canti della tradizione popolare bergamasca da fine 800 ad oggi anche con testi di propria ispirazione"
+    },
+    "versatility": "La versatilità dei componenti della Baghèt Band ed il vario repertorio musicale ci permettono di essere presenti in varie formazioni all'interno di manifestazioni folkloristiche, religiose e rievocazioni storiche."
+  },
+  "gallery": {
+    "title": "Gallery"
+  },
+  "video": {
+    "title": "Video",
+    "description": "Scopri la nostra musica sul canale YouTube"
+  },
+  "contacts": {
+    "title": "Contatti",
+    "email": "Email",
+    "social": "Social",
+    "youtube": "Canale YouTube"
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati",
+    "builtWith": "Realizzato con"
+  }
+}

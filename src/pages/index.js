@@ -1,127 +1,167 @@
 import * as React from "react"
-import { Link } from "gatsby"
-import { StaticImage } from "gatsby-plugin-image"
+import { graphql } from "gatsby"
+import { useTranslation } from "gatsby-plugin-react-i18next"
 
 import Layout from "../components/layout"
 import Seo from "../components/seo"
-import * as styles from "../components/index.module.css"
+import Hero from "../components/Hero"
+import Section from "../components/Section"
+import GalleryGrid from "../components/GalleryGrid"
+import VideoEmbed from "../components/VideoEmbed"
 
-const links = [
-  {
-    text: "Tutorial",
-    url: "https://www.gatsbyjs.com/docs/tutorial",
-    description:
-      "A great place to get started if you're new to web development. Designed to guide you through setting up your first Gatsby site.",
-  },
-  {
-    text: "Examples",
-    url: "https://github.com/gatsbyjs/gatsby/tree/master/examples",
-    description:
-      "A collection of websites ranging from very basic to complex/complete that illustrate how to accomplish specific tasks within your Gatsby sites.",
-  },
-  {
-    text: "Plugin Library",
-    url: "https://www.gatsbyjs.com/plugins",
-    description:
-      "Learn how to add functionality and customize your Gatsby site or app with thousands of plugins built by our amazing developer community.",
-  },
-  {
-    text: "Build and Host",
-    url: "https://www.gatsbyjs.com/cloud",
-    description:
-      "Now you’re ready to show the world! Give your Gatsby site superpowers: Build and host on Netlify. Get started for free!",
-  },
-]
+const IndexPage = () => {
+  const { t } = useTranslation()
 
-const samplePageLinks = [
-  {
-    text: "Page 2",
-    url: "page-2",
-    badge: false,
-    description:
-      "A simple example of linking to another page within a Gatsby site",
-  },
-  { text: "TypeScript", url: "using-typescript" },
-  { text: "Server Side Rendering", url: "using-ssr" },
-  { text: "Deferred Static Generation", url: "using-dsg" },
-]
-
-const moreLinks = [
-  {
-    text: "Documentation",
-    url: "https://gatsbyjs.com/docs/",
-  },
-  {
-    text: "Starters",
-    url: "https://gatsbyjs.com/starters/",
-  },
-  {
-    text: "Showcase",
-    url: "https://gatsbyjs.com/showcase/",
-  },
-  {
-    text: "Contributing",
-    url: "https://www.gatsbyjs.com/contributing/",
-  },
-  { text: "Issues", url: "https://github.com/gatsbyjs/gatsby/issues" },
-]
-
-const utmParameters = `?utm_source=starter&utm_medium=start-page&utm_campaign=default-starter`
-
-const IndexPage = () => (
-  <Layout>
-    <div className={styles.textCenter}>
-      <StaticImage
-        src="../images/example.png"
-        loading="eager"
-        width={64}
-        quality={95}
-        formats={["auto", "webp", "avif"]}
-        alt=""
-        style={{ marginBottom: `var(--space-3)` }}
+  return (
+    <Layout>
+      <Hero
+        title={t('hero.title')}
+        subtitle={t('hero.subtitle')}
+        quote={t('hero.quote')}
+        quoteAuthor={t('hero.quoteAuthor')}
       />
-      <h1>
-        Welcome to <b>Gatsby!</b>
-      </h1>
-      <p className={styles.intro}>
-        <b>Example pages:</b>{" "}
-        {samplePageLinks.map((link, i) => (
-          <React.Fragment key={link.url}>
-            <Link to={link.url}>{link.text}</Link>
-            {i !== samplePageLinks.length - 1 && <> · </>}
-          </React.Fragment>
-        ))}
-        <br />
-        Edit <code>src/pages/index.js</code> to update this page.
-      </p>
-    </div>
-    <ul className={styles.list}>
-      {links.map(link => (
-        <li key={link.url} className={styles.listItem}>
-          <a
-            className={styles.listItemLink}
-            href={`${link.url}${utmParameters}`}
-          >
-            {link.text} ↗
-          </a>
-          <p className={styles.listItemDescription}>{link.description}</p>
-        </li>
-      ))}
-    </ul>
-    {moreLinks.map((link, i) => (
-      <React.Fragment key={link.url}>
-        <a href={`${link.url}${utmParameters}`}>{link.text}</a>
-        {i !== moreLinks.length - 1 && <> · </>}
-      </React.Fragment>
-    ))}
-  </Layout>
-)
 
-/**
- * Head export to define metadata for the page
- *
- * See: https://www.gatsbyjs.com/docs/reference/built-in-components/gatsby-head/
- */
-export const Head = () => <Seo title="Home" />
+      {/* Chi Siamo Section */}
+      <Section id="about" background="light">
+        <h2>{t('about.title')}</h2>
+        <p>{t('about.intro')}</p>
+        <p>{t('about.mission')}</p>
+        <p>{t('about.description')}</p>
+        <p style={{ marginTop: 'var(--space-6)', fontWeight: 600, color: 'var(--color-primary)' }}>
+          {t('about.affiliation')}
+        </p>
+      </Section>
+
+      {/* Il Baghèt Section */}
+      <Section id="baghet" background="defaultBg">
+        <h2>{t('baghet.title')}</h2>
+        <p>{t('baghet.description')}</p>
+        <p>{t('baghet.journey')}</p>
+        <p>{t('baghet.method')}</p>
+        <p style={{ marginTop: 'var(--space-6)', fontStyle: 'italic', color: 'var(--color-text-light)' }}>
+          {t('baghet.artwork')}
+        </p>
+      </Section>
+
+      {/* Repertorio Section */}
+      <Section id="repertoire" background="light">
+        <h2>{t('repertoire.title')}</h2>
+        <p style={{ marginBottom: 'var(--space-6)', fontSize: 'var(--text-lg)' }}>
+          {t('repertoire.intro')}
+        </p>
+        
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 'var(--space-8)', marginTop: 'var(--space-8)' }}>
+          <div style={{ padding: 'var(--space-6)', backgroundColor: 'var(--color-surface)', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-md)', borderLeft: '4px solid var(--color-primary)' }}>
+            <h3 style={{ color: 'var(--color-primary)', marginBottom: 'var(--space-4)' }}>
+              {t('repertoire.medieval.title')}
+            </h3>
+            <p>{t('repertoire.medieval.items')}</p>
+          </div>
+          
+          <div style={{ padding: 'var(--space-6)', backgroundColor: 'var(--color-surface)', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-md)', borderLeft: '4px solid var(--color-secondary)' }}>
+            <h3 style={{ color: 'var(--color-secondary)', marginBottom: 'var(--space-4)' }}>
+              {t('repertoire.sacred.title')}
+            </h3>
+            <p>{t('repertoire.sacred.items')}</p>
+          </div>
+          
+          <div style={{ padding: 'var(--space-6)', backgroundColor: 'var(--color-surface)', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-md)', borderLeft: '4px solid var(--color-accent)' }}>
+            <h3 style={{ color: 'var(--color-accent)', marginBottom: 'var(--space-4)' }}>
+              {t('repertoire.popular.title')}
+            </h3>
+            <p>{t('repertoire.popular.items')}</p>
+          </div>
+        </div>
+        
+        <p style={{ marginTop: 'var(--space-8)', fontSize: 'var(--text-lg)', textAlign: 'center', fontStyle: 'italic' }}>
+          {t('repertoire.versatility')}
+        </p>
+      </Section>
+
+      {/* Gallery Section */}
+      <Section id="gallery" background="defaultBg">
+        <h2 style={{ textAlign: 'center' }}>{t('gallery.title')}</h2>
+        <GalleryGrid />
+      </Section>
+
+      {/* Video Section */}
+      <Section id="video" background="light">
+        <h2 style={{ textAlign: 'center' }}>{t('video.title')}</h2>
+        <p style={{ textAlign: 'center', marginBottom: 'var(--space-8)', fontSize: 'var(--text-lg)' }}>
+          {t('video.description')}
+        </p>
+        <VideoEmbed 
+          channelId="UCgowfHaY2bNM0E6gXI28EPw"
+          title="Baghèt Band YouTube Channel"
+        />
+      </Section>
+
+      {/* Contacts Section */}
+      <Section id="contacts" background="accent">
+        <div style={{ textAlign: 'center' }}>
+          <h2>{t('contacts.title')}</h2>
+          <div style={{ marginTop: 'var(--space-8)' }}>
+            <p style={{ fontSize: 'var(--text-xl)', marginBottom: 'var(--space-3)' }}>
+              <strong>{t('contacts.email')}:</strong>
+            </p>
+            <a 
+              href="mailto:info@baghetband.it"
+              style={{ 
+                fontSize: 'var(--text-2xl)', 
+                color: 'var(--color-surface)',
+                textDecoration: 'none',
+                borderBottom: '2px solid var(--color-surface)',
+                paddingBottom: 'var(--space-1)'
+              }}
+            >
+              info@baghetband.it
+            </a>
+          </div>
+          <div style={{ marginTop: 'var(--space-10)' }}>
+            <p style={{ fontSize: 'var(--text-xl)', marginBottom: 'var(--space-4)' }}>
+              <strong>{t('contacts.social')}:</strong>
+            </p>
+            <a 
+              href="https://www.youtube.com/channel/UCgowfHaY2bNM0E6gXI28EPw"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ 
+                display: 'inline-block',
+                padding: 'var(--space-4) var(--space-8)',
+                backgroundColor: 'var(--color-surface)',
+                color: 'var(--color-primary)',
+                textDecoration: 'none',
+                borderRadius: 'var(--radius-md)',
+                fontSize: 'var(--text-lg)',
+                fontWeight: 600,
+                boxShadow: 'var(--shadow-lg)',
+                transition: 'all var(--transition-base)',
+                fontFamily: 'var(--font-accent)'
+              }}
+            >
+              {t('contacts.youtube')} →
+            </a>
+          </div>
+        </div>
+      </Section>
+    </Layout>
+  )
+}
+
+export const Head = () => <Seo />
+
+export const query = graphql`
+  query ($language: String!) {
+    locales: allLocale(filter: {language: {eq: $language}}) {
+      edges {
+        node {
+          ns
+          data
+          language
+        }
+      }
+    }
+  }
+`
 
 export default IndexPage

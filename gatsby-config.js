@@ -9,10 +9,10 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `Gatsby Default Starter`,
-    description: `Kick off your next, great Gatsby project with this default starter. This barebones starter ships with the main Gatsby configuration files you might need.`,
-    author: `@gatsbyjs`,
-    siteUrl: `https://gatsbystarterdefaultsource.gatsbyjs.io/`,
+    title: `Baghèt Band`,
+    description: `Gruppo folkloristico bergamasco dedicato alla riscoperta e valorizzazione della tradizione musicale popolare attraverso la cornamusa bergamasca`,
+    author: `Baghèt Band`,
+    siteUrl: `https://www.baghetband.it/`,
   },
   plugins: [
     `gatsby-plugin-image`,
@@ -23,18 +23,40 @@ module.exports = {
         path: `${__dirname}/src/images`,
       },
     },
+    {
+      resolve: `gatsby-source-filesystem`,
+      options: {
+        path: `${__dirname}/src/locales`,
+        name: `locale`
+      }
+    },
+    {
+      resolve: `gatsby-plugin-react-i18next`,
+      options: {
+        localeJsonSourceName: `locale`,
+        languages: [`it`, `en`],
+        defaultLanguage: `it`,
+        siteUrl: `https://www.baghetband.it/`,
+        trailingSlash: 'always',
+        i18nextOptions: {
+          interpolation: {
+            escapeValue: false
+          },
+          keySeparator: '.',
+          nsSeparator: false
+        }
+      }
+    },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `gatsby-starter-default`,
-        short_name: `starter`,
+        name: `Baghèt Band - Gruppo Folkloristico Bergamasco`,
+        short_name: `Baghèt Band`,
         start_url: `/`,
-        background_color: `#663399`,
-        // This will impact how browsers show your PWA/website
-        // https://css-tricks.com/meta-theme-color-and-trickery/
-        // theme_color: `#663399`,
+        background_color: `#8B4513`,
+        theme_color: `#B8860B`,
         display: `minimal-ui`,
         icon: `src/images/gatsby-icon.png`, // This path is relative to the root of the site.
       },

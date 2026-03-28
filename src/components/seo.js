@@ -7,8 +7,10 @@
 
 import * as React from "react"
 import { useStaticQuery, graphql } from "gatsby"
+import { useI18next } from "gatsby-plugin-react-i18next"
 
 function Seo({ description, title, children }) {
+  const { language } = useI18next()
   const { site } = useStaticQuery(
     graphql`
       query {
@@ -17,6 +19,7 @@ function Seo({ description, title, children }) {
             title
             description
             author
+            siteUrl
           }
         }
       }
@@ -25,18 +28,23 @@ function Seo({ description, title, children }) {
 
   const metaDescription = description || site.siteMetadata.description
   const defaultTitle = site.siteMetadata?.title
+  const siteUrl = site.siteMetadata?.siteUrl
 
   return (
     <>
-      <title>{defaultTitle ? `${title} | ${defaultTitle}` : title}</title>
+      <html lang={language} />
+      <title>{title ? `${title} | ${defaultTitle}` : defaultTitle}</title>
       <meta name="description" content={metaDescription} />
-      <meta property="og:title" content={title} />
+      <meta property="og:title" content={title || defaultTitle} />
       <meta property="og:description" content={metaDescription} />
       <meta property="og:type" content="website" />
-      <meta name="twitter:card" content="summary" />
+      <meta property="og:url" content={siteUrl} />
+      <meta property="og:locale" content={language === 'it' ? 'it_IT' : 'en_US'} />
+      <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:creator" content={site.siteMetadata?.author || ``} />
-      <meta name="twitter:title" content={title} />
+      <meta name="twitter:title" content={title || defaultTitle} />
       <meta name="twitter:description" content={metaDescription} />
+      <meta name="keywords" content="baghèt, cornamusa bergamasca, folk, tradizioni popolari, gruppo musicale, bergamo, musica tradizionale, bagpipe" />
       {children}
     </>
   )
